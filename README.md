@@ -51,9 +51,9 @@ For the past few years I've also been interested in learning new languages and c
 
 **🐱 My GitHub Data** 
 
-> 📦 633.4 kB Used in GitHub's Storage 
+> 📦 633.5 kB Used in GitHub's Storage 
  > 
-> 🏆 1,021 Contributions in the Year 2026
+> 🏆 1,022 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -88,14 +88,14 @@ Sunday                   1664 commits        █████░░░░░░�
 🕑︎ Time Zone: Europe/Copenhagen
 
 💬 Programming Languages: 
-F#                       5 hrs 27 mins       █████████░░░░░░░░░░░░░░░░   35.59 % 
-Markdown                 3 hrs 4 mins        █████░░░░░░░░░░░░░░░░░░░░   20.06 % 
-XML                      2 hrs 49 mins       █████░░░░░░░░░░░░░░░░░░░░   18.44 % 
-Other                    2 hrs 32 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.55 % 
-JSON                     17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.87 % 
+F#                       4 hrs 6 mins        ████████░░░░░░░░░░░░░░░░░   30.94 % 
+Markdown                 3 hrs 4 mins        ██████░░░░░░░░░░░░░░░░░░░   23.15 % 
+Other                    2 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   19.10 % 
+XML                      2 hrs 21 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.68 % 
+TypeScript               14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.78 % 
 
 💻 Operating System: 
-Mac                      15 hrs 20 mins      █████████████████████████   100.00 % 
+Mac                      13 hrs 17 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C#** 
@@ -111,7 +111,7 @@ Rust                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 29/11/2026 05:52:53 UTC
+ Last Updated on 30/11/2026 06:29:24 UTC
 <!--END_SECTION:waka-->
 
 #### Technologies of Interest
