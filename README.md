@@ -45,7 +45,7 @@ For the past few years I've also been interested in learning new languages and c
 
 ## ✩ Statistics
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C395%20hrs%2033%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C400%20hrs%2026%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.10%20million%20lines%20of%20code-blue?style=flat)
 
@@ -53,7 +53,7 @@ For the past few years I've also been interested in learning new languages and c
 
 > 📦 633.5 kB Used in GitHub's Storage 
  > 
-> 🏆 1,022 Contributions in the Year 2026
+> 🏆 1,029 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -88,30 +88,30 @@ Sunday                   1664 commits        █████░░░░░░�
 🕑︎ Time Zone: Europe/Copenhagen
 
 💬 Programming Languages: 
-F#                       4 hrs 6 mins        ████████░░░░░░░░░░░░░░░░░   30.94 % 
-Markdown                 3 hrs 4 mins        ██████░░░░░░░░░░░░░░░░░░░   23.15 % 
-Other                    2 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   19.10 % 
-XML                      2 hrs 21 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.68 % 
-TypeScript               14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.78 % 
+Markdown                 4 hrs 23 mins       ███████░░░░░░░░░░░░░░░░░░   27.28 % 
+F#                       4 hrs 8 mins        ██████░░░░░░░░░░░░░░░░░░░   25.76 % 
+XML                      2 hrs 22 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.78 % 
+Turtle                   1 hr 55 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.01 % 
+Other                    1 hr 55 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.96 % 
 
 💻 Operating System: 
-Mac                      13 hrs 17 mins      █████████████████████████   100.00 % 
+Mac                      16 hrs 4 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C#** 
 
 ```text
-Swift                    10 repos            ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
-Java                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
-HTML                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
-F#                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
-Rust                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
+Swift                    10 repos            ███░░░░░░░░░░░░░░░░░░░░░░   10.10 % 
+Java                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+HTML                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+F#                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+Rust                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
 ```
 
 
 
 
- Last Updated on 30/11/2026 06:29:24 UTC
+ Last Updated on 01/12/2026 14:35:13 UTC
 <!--END_SECTION:waka-->
 
 #### Technologies of Interest
