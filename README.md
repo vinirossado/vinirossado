@@ -88,14 +88,14 @@ Sunday                   1664 commits        █████░░░░░░�
 🕑︎ Time Zone: Europe/Copenhagen
 
 💬 Programming Languages: 
-Markdown                 4 hrs 45 mins       █████████░░░░░░░░░░░░░░░░   34.29 % 
-F#                       3 hrs 18 mins       ██████░░░░░░░░░░░░░░░░░░░   23.75 % 
-Turtle                   2 hrs 26 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.59 % 
-Other                    50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
-TypeScript               33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.06 % 
+F#                       3 hrs 3 mins        ███████░░░░░░░░░░░░░░░░░░   27.99 % 
+Markdown                 2 hrs 26 mins       ██████░░░░░░░░░░░░░░░░░░░   22.38 % 
+Turtle                   2 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   20.96 % 
+Other                    50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
+TypeScript               46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.10 % 
 
 💻 Operating System: 
-Mac                      13 hrs 53 mins      █████████████████████████   100.00 % 
+Mac                      10 hrs 54 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C#** 
@@ -111,7 +111,7 @@ Rust                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 04/12/2026 13:10:36 UTC
+ Last Updated on 05/12/2026 06:17:53 UTC
 <!--END_SECTION:waka-->
 
 #### Technologies of Interest
