@@ -45,7 +45,7 @@ For the past few years I've also been interested in learning new languages and c
 
 ## ✩ Statistics
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C408%20hrs%2036%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C411%20hrs%2043%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.10%20million%20lines%20of%20code-blue?style=flat)
 
@@ -88,14 +88,14 @@ Sunday                   1664 commits        █████░░░░░░�
 🕑︎ Time Zone: Europe/Copenhagen
 
 💬 Programming Languages: 
-F#                       3 hrs 57 mins       ███████████░░░░░░░░░░░░░░   44.66 % 
-Markdown                 1 hr 29 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.78 % 
-Other                    48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.05 % 
-TypeScript               47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
-Turtle                   30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.79 % 
+F#                       5 hrs 23 mins       ████████████░░░░░░░░░░░░░   48.28 % 
+Markdown                 1 hr 47 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.01 % 
+TypeScript               54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.17 % 
+Diff                     44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.60 % 
+Bash                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.93 % 
 
 💻 Operating System: 
-Mac                      8 hrs 51 mins       █████████████████████████   100.00 % 
+Mac                      11 hrs 10 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C#** 
@@ -111,7 +111,7 @@ Rust                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 10:02:27 UTC
+ Last Updated on 09/12/2026 09:57:15 UTC
 <!--END_SECTION:waka-->
 
 #### Technologies of Interest
