@@ -47,13 +47,13 @@ For the past few years I've also been interested in learning new languages and c
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-3%2C425%20hrs%203%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.10%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.28%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 633.6 kB Used in GitHub's Storage 
+> 📦 633.9 kB Used in GitHub's Storage 
  > 
-> 🏆 1,050 Contributions in the Year 2026
+> 🏆 1,089 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -64,21 +64,21 @@ For the past few years I've also been interested in learning new languages and c
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2628 commits        ████████░░░░░░░░░░░░░░░░░   32.45 % 
-🌆 Daytime                2417 commits        ███████░░░░░░░░░░░░░░░░░░   29.84 % 
-🌃 Evening                2879 commits        █████████░░░░░░░░░░░░░░░░   35.55 % 
-🌙 Night                  175 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
+🌞 Morning                2796 commits        ████████░░░░░░░░░░░░░░░░░   33.03 % 
+🌆 Daytime                2545 commits        ████████░░░░░░░░░░░░░░░░░   30.06 % 
+🌃 Evening                2950 commits        █████████░░░░░░░░░░░░░░░░   34.85 % 
+🌙 Night                  175 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.07 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   2115 commits        ███████░░░░░░░░░░░░░░░░░░   26.11 % 
-Tuesday                  1188 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
-Wednesday                1124 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.88 % 
-Thursday                 776 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.58 % 
-Friday                   694 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
-Saturday                 538 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.64 % 
-Sunday                   1664 commits        █████░░░░░░░░░░░░░░░░░░░░   20.55 % 
+Monday                   2160 commits        ██████░░░░░░░░░░░░░░░░░░░   25.51 % 
+Tuesday                  1262 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.91 % 
+Wednesday                1172 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.84 % 
+Thursday                 838 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.90 % 
+Friday                   742 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.76 % 
+Saturday                 598 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
+Sunday                   1694 commits        █████░░░░░░░░░░░░░░░░░░░░   20.01 % 
 ```
 
 
@@ -88,14 +88,14 @@ Sunday                   1664 commits        █████░░░░░░�
 🕑︎ Time Zone: Europe/Copenhagen
 
 💬 Programming Languages: 
-F#                       8 hrs 45 mins       ██████████░░░░░░░░░░░░░░░   40.72 % 
-Markdown                 6 hrs 10 mins       ███████░░░░░░░░░░░░░░░░░░   28.73 % 
-Other                    2 hrs 44 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.73 % 
-TypeScript               52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.06 % 
-Diff                     44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.43 % 
+F#                       9 hrs 36 mins       ██████████░░░░░░░░░░░░░░░   40.68 % 
+Markdown                 7 hrs 14 mins       ████████░░░░░░░░░░░░░░░░░   30.64 % 
+Other                    3 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.50 % 
+TypeScript               51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.62 % 
+Diff                     44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
 
 💻 Operating System: 
-Mac                      21 hrs 31 mins      █████████████████████████   100.00 % 
+Mac                      23 hrs 36 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C#** 
@@ -111,7 +111,7 @@ Rust                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 12:43:08 UTC
+ Last Updated on 15/12/2026 18:34:34 UTC
 <!--END_SECTION:waka-->
 
 #### Technologies of Interest
