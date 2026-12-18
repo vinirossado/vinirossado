@@ -45,7 +45,7 @@ For the past few years I've also been interested in learning new languages and c
 
 ## ✩ Statistics
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C433%20hrs%2022%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C436%20hrs%2015%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-12.28%20million%20lines%20of%20code-blue?style=flat)
 
@@ -53,7 +53,7 @@ For the past few years I've also been interested in learning new languages and c
 
 > 📦 633.9 kB Used in GitHub's Storage 
  > 
-> 🏆 1,090 Contributions in the Year 2026
+> 🏆 1,093 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -88,14 +88,14 @@ Sunday                   1694 commits        █████░░░░░░�
 🕑︎ Time Zone: Europe/Copenhagen
 
 💬 Programming Languages: 
-F#                       8 hrs 26 mins       █████████░░░░░░░░░░░░░░░░   35.85 % 
-Markdown                 6 hrs 49 mins       ███████░░░░░░░░░░░░░░░░░░   28.97 % 
-Other                    5 hrs               █████░░░░░░░░░░░░░░░░░░░░   21.26 % 
-TypeScript               46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.29 % 
-XML                      33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.36 % 
+Markdown                 6 hrs 45 mins       ████████░░░░░░░░░░░░░░░░░   31.42 % 
+F#                       5 hrs 54 mins       ███████░░░░░░░░░░░░░░░░░░   27.45 % 
+Other                    5 hrs 7 mins        ██████░░░░░░░░░░░░░░░░░░░   23.86 % 
+TypeScript               1 hr 49 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.46 % 
+HTML                     32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
 
 💻 Operating System: 
-Mac                      23 hrs 33 mins      █████████████████████████   100.00 % 
+Mac                      21 hrs 31 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C#** 
@@ -111,7 +111,7 @@ Rust                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 04:51:17 UTC
+ Last Updated on 18/12/2026 04:08:19 UTC
 <!--END_SECTION:waka-->
 
 #### Technologies of Interest
