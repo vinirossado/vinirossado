@@ -51,9 +51,9 @@ For the past few years I've also been interested in learning new languages and c
 
 **🐱 My GitHub Data** 
 
-> 📦 634.5 kB Used in GitHub's Storage 
+> 📦 634.6 kB Used in GitHub's Storage 
  > 
-> 🏆 1,203 Contributions in the Year 2026
+> 🏆 1,210 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -64,21 +64,21 @@ For the past few years I've also been interested in learning new languages and c
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2799 commits        ████████░░░░░░░░░░░░░░░░░   32.96 % 
-🌆 Daytime                2556 commits        ████████░░░░░░░░░░░░░░░░░   30.10 % 
-🌃 Evening                2962 commits        █████████░░░░░░░░░░░░░░░░   34.88 % 
+🌞 Morning                2801 commits        ████████░░░░░░░░░░░░░░░░░   32.96 % 
+🌆 Daytime                2560 commits        ████████░░░░░░░░░░░░░░░░░   30.12 % 
+🌃 Evening                2963 commits        █████████░░░░░░░░░░░░░░░░   34.86 % 
 🌙 Night                  175 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   2160 commits        ██████░░░░░░░░░░░░░░░░░░░   25.44 % 
-Tuesday                  1262 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.86 % 
-Wednesday                1172 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
-Thursday                 844 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.94 % 
-Friday                   742 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.74 % 
+Monday                   2160 commits        ██████░░░░░░░░░░░░░░░░░░░   25.41 % 
+Tuesday                  1262 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
+Wednesday                1172 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
+Thursday                 845 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.94 % 
+Friday                   748 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.80 % 
 Saturday                 609 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.17 % 
-Sunday                   1703 commits        █████░░░░░░░░░░░░░░░░░░░░   20.05 % 
+Sunday                   1703 commits        █████░░░░░░░░░░░░░░░░░░░░   20.04 % 
 ```
 
 
@@ -88,14 +88,14 @@ Sunday                   1703 commits        █████░░░░░░�
 🕑︎ Time Zone: Europe/Copenhagen
 
 💬 Programming Languages: 
-F#                       12 hrs 27 mins      ████████░░░░░░░░░░░░░░░░░   30.91 % 
-Markdown                 11 hrs 34 mins      ███████░░░░░░░░░░░░░░░░░░   28.70 % 
-TypeScript               6 hrs 41 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.62 % 
-YAML                     3 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.64 % 
-Text                     2 hrs 42 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.72 % 
+F#                       9 hrs 46 mins       ███████░░░░░░░░░░░░░░░░░░   29.10 % 
+Markdown                 9 hrs 46 mins       ███████░░░░░░░░░░░░░░░░░░   29.09 % 
+TypeScript               6 hrs               ████░░░░░░░░░░░░░░░░░░░░░   17.90 % 
+YAML                     2 hrs 57 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.79 % 
+Text                     2 hrs 42 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
 
 💻 Operating System: 
-Mac                      40 hrs 18 mins      █████████████████████████   100.00 % 
+Mac                      33 hrs 35 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C#** 
@@ -111,7 +111,7 @@ Rust                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 04:52:14 UTC
+ Last Updated on 26/12/2026 04:49:19 UTC
 <!--END_SECTION:waka-->
 
 #### Technologies of Interest
