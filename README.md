@@ -47,13 +47,13 @@ For the past few years I've also been interested in learning new languages and c
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-3%2C468%20hrs%2020%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-14.16%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-17.87%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 637.0 kB Used in GitHub's Storage 
+> 📦 636.9 kB Used in GitHub's Storage 
  > 
-> 🏆 1,452 Contributions in the Year 2026
+> 🏆 1,741 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -64,21 +64,21 @@ For the past few years I've also been interested in learning new languages and c
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                3126 commits        ████████░░░░░░░░░░░░░░░░░   31.64 % 
-🌆 Daytime                3076 commits        ████████░░░░░░░░░░░░░░░░░   31.13 % 
-🌃 Evening                3411 commits        █████████░░░░░░░░░░░░░░░░   34.52 % 
-🌙 Night                  267 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+🌞 Morning                4242 commits        ███████░░░░░░░░░░░░░░░░░░   29.70 % 
+🌆 Daytime                4397 commits        ████████░░░░░░░░░░░░░░░░░   30.78 % 
+🌃 Evening                5028 commits        █████████░░░░░░░░░░░░░░░░   35.20 % 
+🌙 Night                  616 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
 ```
-📅 **I'm Most Productive on Monday** 
+📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   2426 commits        ██████░░░░░░░░░░░░░░░░░░░   24.55 % 
-Tuesday                  1412 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
-Wednesday                1326 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.42 % 
-Thursday                 982 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.94 % 
-Friday                   887 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.98 % 
-Saturday                 800 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.10 % 
-Sunday                   2047 commits        █████░░░░░░░░░░░░░░░░░░░░   20.72 % 
+Monday                   3226 commits        ██████░░░░░░░░░░░░░░░░░░░   22.59 % 
+Tuesday                  1949 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.65 % 
+Wednesday                1745 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
+Thursday                 1315 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.21 % 
+Friday                   1245 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.72 % 
+Saturday                 1462 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.24 % 
+Sunday                   3341 commits        ██████░░░░░░░░░░░░░░░░░░░   23.39 % 
 ```
 
 
@@ -88,14 +88,14 @@ Sunday                   2047 commits        █████░░░░░░�
 🕑︎ Time Zone: Europe/Copenhagen
 
 💬 Programming Languages: 
-F#                       7 hrs 30 mins       ████████░░░░░░░░░░░░░░░░░   33.90 % 
-Markdown                 5 hrs               ██████░░░░░░░░░░░░░░░░░░░   22.64 % 
-TypeScript               3 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
-YAML                     2 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.33 % 
-Text                     1 hr 45 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.94 % 
+F#                       3 hrs 44 mins       ████████░░░░░░░░░░░░░░░░░   30.40 % 
+YAML                     2 hrs 57 mins       ██████░░░░░░░░░░░░░░░░░░░   23.99 % 
+Markdown                 2 hrs 50 mins       ██████░░░░░░░░░░░░░░░░░░░   23.05 % 
+TypeScript               2 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.73 % 
+CSS                      20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.80 % 
 
 💻 Operating System: 
-Mac                      22 hrs 9 mins       █████████████████████████   100.00 % 
+Mac                      12 hrs 18 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C#** 
@@ -103,15 +103,15 @@ Mac                      22 hrs 9 mins       ███████████�
 ```text
 Swift                    10 repos            ███░░░░░░░░░░░░░░░░░░░░░░   10.10 % 
 Java                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+F#                       2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
 HTML                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
-F#                       1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
 Rust                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
 ```
 
 
 
 
- Last Updated on 28/12/2026 05:01:05 UTC
+ Last Updated on 29/12/2026 06:06:22 UTC
 <!--END_SECTION:waka-->
 
 #### Technologies of Interest
